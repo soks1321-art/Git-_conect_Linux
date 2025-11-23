@@ -1,0 +1,11 @@
+#!/bin/bash
+
+echo "Hello $USER !"
+
+date
+
+echo $PWD
+
+ps -ef | grep bioset | grep -v grep | wc -l
+
+ls -la /etc/passwd | awk '{print $1}'
